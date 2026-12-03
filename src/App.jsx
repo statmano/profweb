@@ -37,10 +37,11 @@ const timeline = [
 
 const projects = [
   {
-    title: 'Tiny Demo: Compute Localization',
+    title: 'Compute Localization',
     summary:
-      'A quick demonstration of customization capabilities of Fastly Compute\'s localization features.',
+      'A quick demo and full kitchen sink of customization capabilities of Fastly Compute\'s localization features.',
     link: 'https://statmano.github.io/weathertest/',
+    link: 'https://heavily-winning-dove.edgecompute.app/'
     tags: ['Edge Computing', 'Localization', 'Language'],
 
   },
