@@ -10,13 +10,15 @@ function ProjectsSection({ projects }) {
           <article className="project-card" key={project.title}>
             <h3>{project.title}</h3>
             <p>{project.summary}</p>
-            <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
-              View Project
-            </a>
-            <div className="tag-row">
-              {project.tags.map((tag) => (
-                <span key={tag}>{tag}</span>
-              ))}
+            <div className="project-card-footer">
+              <a className="project-link" href={project.link} target="_blank" rel="noreferrer">
+                View Project
+              </a>
+              <div className="tag-row">
+                {project.tags.map((tag) => (
+                  <span key={tag}>{tag}</span>
+                ))}
+              </div>
             </div>
           </article>
         ))}
