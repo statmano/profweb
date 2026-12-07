@@ -11,7 +11,11 @@ function ExperienceSection({ timeline }) {
             <div className="timeline-period">{item.period}</div>
             <h3>{item.title}</h3>
             <p className="company">{item.company}</p>
-            <p>{item.description}</p>
+            <ul className="timeline-description">
+              {item.description.map((bullet) => (
+                <li key={bullet}>{bullet}</li>
+              ))}
+            </ul>
           </article>
         ))}
       </div>

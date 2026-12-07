@@ -16,22 +16,32 @@ const timeline = [
     title: 'Product Manager (Developer Experience)',
     company: 'Fastly / Glitch',
     period: '2022 — 2026',
-    description:
-      '- Optimized analytics and reporting.<br>- Improved developer experience for internal and external users.<br>- Led entire product lifecycle and prioritized backlog for multiple teams.<br>- Collaborated with cross-functional teams to deliver high-quality products.',
+    description: [
+      'Optimized analytics and reporting.',
+      'Improved developer experience for internal and external users.',
+      'Led entire product lifecycle and prioritized backlog for multiple teams.',
+      'Collaborated with cross-functional teams to deliver high-quality products.',
+    ],
   },
   {
     title: 'Associate Product Manager, Operations Specialist II, Sales and Support',
     company: 'Fog Creek Software Glitch',
     period: '2017 — 2022',
-    description:
-      '- Oversaw Operations for a company that went from a small startup, to Series A and eventual acquistion by Fastly.<br>- Managed and improved internal tools and processes for Sales, Support, and Operations teams.<br>- Developed systems and processes to improve customer experience and internal efficiency.',
+    description: [
+      'Oversaw Operations for a company that went from a small startup to Series A and eventual acquisition by Fastly.',
+      'Managed and improved internal tools and processes for Sales, Support, and Operations teams.',
+      'Developed systems and processes to improve customer experience and internal efficiency.',
+    ],
   },
   {
     title: 'The Kitchen Sink',
     company: 'Various Companies',
     period: '2001 — 2016',
-    description:
-      'Gathered diverse experiences across various roles and industries. From helping running small businesses, to working on teams at large enterprises, I have a wide range of experiences that help me approach problems from multiple perspectives, challenge norms, and find creative solutions.',
+    description: [
+      'Gathered diverse experiences across various roles and industries.',
+      'From helping run small businesses to working on teams at large enterprises.',
+      'Use a wide range of experiences to approach problems from multiple perspectives, challenge norms, and find creative solutions.',
+    ],
   },
 ]
 
