@@ -31,7 +31,7 @@ const timeline = [
     company: 'Various Companies',
     period: '2001 — 2016',
     description:
-      'Gathered diverse experiences across various roles and industries. From helping running small businesses, to working on teams at large enterprises, I have a wide range of experiences that help me approach problems from multiple perspectives, challenge nroms, and find creative solutions.',
+      'Gathered diverse experiences across various roles and industries. From helping running small businesses, to working on teams at large enterprises, I have a wide range of experiences that help me approach problems from multiple perspectives, challenge norms, and find creative solutions.',
   },
 ]
 
@@ -52,7 +52,7 @@ const projects = [
     tags: ['Edge Computing', 'Location', 'Maps'],
   },
   {
-    title: 'Tiny Demo:Compute Localization',
+    title: 'Tiny Demo: Compute Localization',
     summary:
       'A quick demo of customization capabilities of Fastly Compute\'s localization features.',
     link: 'https://statmano.github.io/weathertest/',

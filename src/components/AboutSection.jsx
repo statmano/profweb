@@ -8,7 +8,7 @@ function AboutSection({ highlights }) {
       <div className="about-grid">
         <p>
           I’m a Product Manager with wide-ranging experience who enjoys translating complex ideas into elegant,
-          intuitive products and solutions. I have a diverse background of experience that spans various industries and roles that helps challenge the status-quo and create opporunities to help businesses grow and achieve greater heights.
+          intuitive products and solutions. I have a diverse background of experience that spans various industries and roles that helps challenge the status-quo and create opportunities to help businesses grow and achieve greater heights.
         </p>
         <ul className="highlights">
           {highlights.map((item) => (
