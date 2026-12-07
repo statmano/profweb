@@ -17,14 +17,14 @@ const timeline = [
     company: 'Fastly / Glitch',
     period: '2022 — 2026',
     description:
-      '- Optimized analytics and reporting.\n- Improved developer experience for internal and external users.\n- Led entire product lifecycle and prioritized backlog for multiple teams.\n- Collaborated with cross-functional teams to deliver high-quality products.',
+      '- Optimized analytics and reporting.<br />- Improved developer experience for internal and external users.<br />- Led entire product lifecycle and prioritized backlog for multiple teams.<br />- Collaborated with cross-functional teams to deliver high-quality products.',
   },
   {
     title: 'Associate Product Manager, Operations Specialist II, Sales and Support',
     company: 'Fog Creek Software / Glitch',
     period: '2017 — 2022',
     description:
-      '- Oversaw Operations for a company that went from a small startup, to Series A and eventual acquistion by Fastly.\n- Managed and improved internal tools and processes for Sales, Support, and Operations teams.\n- Developed systems and processes to improve customer experience and internal efficiency.',
+      '- Oversaw Operations for a company that went from a small startup, to Series A and eventual acquistion by Fastly.<br />- Managed and improved internal tools and processes for Sales, Support, and Operations teams.<br />- Developed systems and processes to improve customer experience and internal efficiency.',
   },
   {
     title: 'The Kitchen Sink',
