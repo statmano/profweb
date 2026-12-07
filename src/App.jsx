@@ -39,7 +39,7 @@ const projects = [
   {
     title: 'Compute Localization',
     summary:
-      'A full demo of customizing an e-commerce site at the edge for accept-language and localization changes.<br />  (Demo controls at bottom)',
+      'A full demo of customizing an e-commerce site at the edge for accept-language and localization changes.\n(Demo controls at bottom)',
     link: 'https://heavily-winning-dove.edgecompute.app/',
     tags: ['Edge Computing', 'Localization', 'Language'],
 
