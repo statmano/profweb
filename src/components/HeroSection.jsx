@@ -2,7 +2,7 @@ function HeroSection() {
   return (
     <header className="hero-section">
       <div className="hero-copy">
-        <p className="eyebrow">Product Manager | Developer Experience</p>
+        <p className="eyebrow">Product Manager</p>
         <h1>Sean O'Brien</h1>
         <p className="hero-text">
           I create thoughtful digital experiences that blend polished interfaces,

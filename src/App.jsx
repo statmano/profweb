@@ -6,7 +6,7 @@ import ProjectsSection from './components/ProjectsSection'
 import ContactSection from './components/ContactSection'
 
 const highlights = [
-  'Product-minded development with a strong design and strategicsensibility',
+  'Product-minded development with a strong design and strategic sensibility',
   'Experience in helping build and scale web communities and internal tools',
   'Collaborative approach to planning, implementation, and iteration',
 ]
@@ -39,8 +39,7 @@ const projects = [
   {
     title: 'Compute Localization',
     summary:
-      'A quick demo and full kitchen sink of customization capabilities of Fastly Compute\'s localization features.',
-    link: 'https://statmano.github.io/weathertest/',
+      'A full demo of customizing an e-commerce site at the edge for accept-language and localization changes.',
     link: 'https://heavily-winning-dove.edgecompute.app/'
     tags: ['Edge Computing', 'Localization', 'Language'],
 
@@ -53,11 +52,11 @@ const projects = [
     tags: ['Edge Computing', 'Location', 'Maps'],
   },
   {
-    title: 'Draft Lottery',
+    title: 'Tiny Demo:Compute Localization',
     summary:
-      'A simple web application for generating fantasy draft orders via a lottery system.',
-    link: 'https://statmano.github.io/draft-lottery/',
-    tags: ['Javascript', 'Tools'],
+      'A quick demo of customization capabilities of Fastly Compute\'s localization features.',
+    link: 'https://statmano.github.io/weathertest/',
+    tags: ['Edge Computing', 'Localization', 'Language'],
   },
 ]
 
