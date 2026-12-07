@@ -38,9 +38,7 @@ const timeline = [
     company: 'Various Companies',
     period: '2001 — 2016',
     description: [
-      'Gathered diverse experiences across various roles and industries.',
-      'From helping run small businesses to working on teams at large enterprises.',
-      'Use a wide range of experiences to approach problems from multiple perspectives, challenge norms, and find creative solutions.',
+      'Gathered diverse experiences across various roles and industries. From helping run small businesses to working on teams at large enterprises. Use a wide range of experiences to approach problems from multiple perspectives, challenge norms, and find creative solutions.',
     ],
   },
 ]
